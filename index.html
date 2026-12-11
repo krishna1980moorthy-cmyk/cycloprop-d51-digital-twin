@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CycloProp CP-REV-D51 — 3D Digital Twin</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='6' fill='%2310b981'/></svg>" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="twin-canvas"></canvas>
+
+      <!-- Subtle floating identity badge -->
+      <header class="hud-badge" id="hud-badge">
+        <div class="badge-dot"></div>
+        <span class="badge-brand">CYCLOPROP</span>
+        <span class="badge-sep">/</span>
+        <span class="badge-rev">CP-REV-D51</span>
+        <span class="badge-meta" id="hud-live-meta">φ 0.0° · e 4.00 mm · θ ±34.9°</span>
+      </header>
+
+      <!-- Minimal top-right telemetry drawer toggle (collapsed by default: digital twin only) -->
+      <div class="hud-top-right" id="hud-top-right">
+        <button class="chip-btn" id="btn-specs" type="button" title="Toggle live kinematic & structural telemetry">Telemetry</button>
+      </div>
+
+      <!-- Optional collapsible telemetry card -->
+      <aside class="telemetry-card hidden" id="telemetry-card">
+        <div class="tele-head">D5 Closed-Form Solver</div>
+        <div class="tele-grid">
+          <span>Rotor speed</span><strong id="t-rpm">2369 RPM (39.5 Hz)</strong>
+          <span>Carrier angle ψ</span><strong id="t-psi">0.00°</strong>
+          <span>Servo X / Y</span><strong id="t-servo">0.0° / 0.0°</strong>
+          <span>Min transm. μ</span><strong id="t-mu">82.0°</strong>
+          <span>Blade 1..4 θ°</span><strong id="t-thetas">0 / 0 / 0 / 0</strong>
+          <span>Dry mass (D51)</span><strong>755.72 g (SC02)</strong>
+          <span>Quasi-2D Thrust</span><strong>19.04 N (2369 RPM)</strong>
+        </div>
+      </aside>
+
+      <!-- Cursor-following part inspection tooltip -->
+      <div class="part-tooltip hidden" id="part-tooltip">
+        <div class="tt-head">
+          <span class="tt-title" id="tt-title"></span>
+          <span class="tt-pipe">|</span>
+          <span class="tt-qty" id="tt-qty"></span>
+        </div>
+        <div class="tt-sub" id="tt-sub"></div>
+        <div class="tt-desc" id="tt-desc"></div>
+      </div>
+
+      <!-- 3D Projected Part Callout Labels -->
+      <div class="labels-layer" id="labels-layer"></div>
+
+      <!-- Video Chapter Overlay (hidden in interactive browser mode; shown in ?present=1 mode) -->
+      <div class="chapter-overlay hidden" id="chapter-overlay">
+        <div class="chapter-pill" id="chapter-tag">CHAPTER 01</div>
+        <h1 class="chapter-title" id="chapter-title"></h1>
+        <p class="chapter-sub" id="chapter-sub"></p>
+      </div>
+
+      <!-- Single clean bottom digital-twin control dock -->
+      <footer class="control-dock" id="control-dock">
+        <div class="sliders-row">
+          <label class="ctrl-slider">
+            <div class="ctrl-top"><span>Rotor azimuth (deg)</span><strong id="val-azimuth">0.0°</strong></div>
+            <input id="rng-azimuth" type="range" min="0" max="360" step="0.5" value="0" />
+          </label>
+          <label class="ctrl-slider">
+            <div class="ctrl-top"><span>Vector command (deg)</span><strong id="val-vector">90°</strong></div>
+            <input id="rng-vector" type="range" min="-180" max="180" step="1" value="90" />
+          </label>
+          <label class="ctrl-slider">
+            <div class="ctrl-top"><span>Eccentricity |e| (mm)</span><strong id="val-ecc">4.00 mm</strong></div>
+            <input id="rng-ecc" type="range" min="0" max="4.0" step="0.05" value="4.0" />
+          </label>
+          <label class="ctrl-slider">
+            <div class="ctrl-top"><span>Exploded view</span><strong id="val-explode">0%</strong></div>
+            <input id="rng-explode" type="range" min="0" max="100" step="1" value="0" />
+          </label>
+          <label class="ctrl-slider">
+            <div class="ctrl-top"><span>Spin speed</span><strong id="val-speed">Slow (1.0x)</strong></div>
+            <input id="rng-speed" type="range" min="0" max="3" step="1" value="1" />
+          </label>
+        </div>
+
+        <div class="actions-row">
+          <button class="pill-btn active" id="btn-play" type="button">Pause</button>
+          <button class="pill-btn" id="btn-labels" type="button">Labels</button>
+          <button class="pill-btn" id="btn-xray" type="button">See-through blades</button>
+          <button class="pill-btn active" id="btn-path" type="button">Show blade path</button>
+          <span class="dock-sep"></span>
+          <button class="pill-btn cam-btn active" id="btn-cam-iso" type="button">Isometric</button>
+          <button class="pill-btn cam-btn" id="btn-cam-end" type="button">End view</button>
+          <button class="pill-btn cam-btn" id="btn-cam-side" type="button">Side view</button>
+          <button class="pill-btn" id="btn-reset" type="button">Reset</button>
+        </div>
+      </footer>
+
+      <!-- Loading scrim -->
+      <div class="loading-scrim" id="loading-scrim">
+        <div class="spinner"></div>
+        <span>Loading CycloProp CP-REV-D51 CAD Twin…</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

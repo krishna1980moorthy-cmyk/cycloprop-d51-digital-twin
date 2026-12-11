@@ -1,0 +1,338 @@
+{
+  "base_tubes": {
+    "id": "base_tubes",
+    "title": "Lower Base Tubes & Clamps",
+    "qty": "2 tubes + clamps",
+    "material": "OD10/ID8 mm CFRP",
+    "mass": "27.17 g tubes",
+    "description": "Connects both uprights to the test stand / UAV lower mounting rails."
+  },
+  "bearings_main": {
+    "id": "bearings_main",
+    "title": "Main Shaft Bearings 6801-2RS",
+    "qty": "2 off (12x21x5)",
+    "material": "Steel ball bearing + housings",
+    "mass": "11.00 g bearings",
+    "description": "Supports rotating OD12 CFRP main shaft at Z = +-127.5 mm."
+  },
+  "carrier_master": {
+    "id": "carrier_master",
+    "title": "Eccentric Carrier & Rigid Master Arm",
+    "qty": "1 spider + 1 arm + pins",
+    "material": "Al 7075 carrier + CFRP arm",
+    "mass": "9.64 g",
+    "description": "Spins around displaced center (ex, ey); Master Arm rigidly phases Blade 1."
+  },
+  "cross_slide_base": {
+    "id": "cross_slide_base",
+    "title": "Cross-Slide Base Frame & Y Rails",
+    "qty": "1 frame + 2 rails + stops",
+    "material": "CFRP + SS guide rods",
+    "mass": "12.86 g base",
+    "description": "Stationary mounting plate anchoring orthogonal Y linear guide rails."
+  },
+  "drive_belt": {
+    "id": "drive_belt",
+    "title": "3MGT 9 mm Timing Belt (267 mm)",
+    "qty": "1 off",
+    "material": "Neoprene-glass closed belt",
+    "mass": "3.14 g",
+    "description": "Transfers motor torque across 3.6:1 speed reduction (20T : 72T D51 spec)."
+  },
+  "endplate_drive": {
+    "id": "endplate_drive",
+    "title": "Rotor Endplate & Collar (Drive)",
+    "qty": "2 rings + collars",
+    "material": "CFRP QI + Al 7075 + 4x iglide",
+    "mass": "23.30 g endplate",
+    "description": "Drive-side rotor wheel reacting ~313 N centrifugal blade loads at R = 160 mm."
+  },
+  "endplate_link": {
+    "id": "endplate_link",
+    "title": "Rotor Endplate & Collar (Link)",
+    "qty": "2 rings + collars",
+    "material": "CFRP QI + Al 7075 + 4x iglide",
+    "mass": "23.30 g endplate",
+    "description": "Open-ring rotor wheel supporting blade link pins at R = 160 mm."
+  },
+  "frame_stiffeners_drive": {
+    "id": "frame_stiffeners_drive",
+    "title": "Frame Braces & Strips (Drive)",
+    "qty": "D2/D3 pkg",
+    "material": "CFRP + Al 7075",
+    "mass": "~27 g split",
+    "description": "Drive-side leg ribs, braces, and motor plate strips suppressing torsion."
+  },
+  "frame_stiffeners_link": {
+    "id": "frame_stiffeners_link",
+    "title": "Frame Doublers & Braces (Link)",
+    "qty": "D2/C6/C7B pkg",
+    "material": "CFRP + Al 7075 brackets",
+    "mass": "~27 g split",
+    "description": "Added in D2/C6/C7B modal & buckling fixes; stiffens upright-to-hub path."
+  },
+  "main_shaft": {
+    "id": "main_shaft",
+    "title": "Main CFRP Shaft & 7075 Inserts",
+    "qty": "1 shaft + 3 inserts",
+    "material": "OD12/ID10 CFRP + Al 7075",
+    "mass": "17.16 g",
+    "description": "Primary rotor torque & bending spine; 7075 inserts prevent clamp crush."
+  },
+  "motor_mount_plate": {
+    "id": "motor_mount_plate",
+    "title": "Motor Mount Plate & Stiffeners",
+    "qty": "1 plate + strips",
+    "material": "2 mm CFRP QI",
+    "mass": "10.08 g",
+    "description": "Cantilevered mount holding SunnySky X2820 V3 570KV motor on drive side."
+  },
+  "motor_pulley": {
+    "id": "motor_pulley",
+    "title": "Drive Pinion Pulley (20T 3MGT Spec)",
+    "qty": "1 off (D49 shows 17T env.)",
+    "material": "CNC Aluminum",
+    "mass": "12.46 g (20T D51)",
+    "description": "High-speed motor pinion driving the 3MGT belt at 8528 RPM."
+  },
+  "pushrod_1": {
+    "id": "pushrod_1",
+    "title": "Pitch Pushrod #1 -> Blade 2",
+    "qty": "3 off total",
+    "material": "OD5.5/ID3.0 CFRP + 7075 spigots",
+    "mass": "3.99 g/ea",
+    "description": "D51 safety upgrade (Euler SF 3.00 vs 292.5 N); drives Blade 2 cyclic pitch."
+  },
+  "pushrod_2": {
+    "id": "pushrod_2",
+    "title": "Pitch Pushrod #2 -> Blade 3",
+    "qty": "3 off total",
+    "material": "OD5.5/ID3.0 CFRP + 7075 spigots",
+    "mass": "3.99 g/ea",
+    "description": "D51 safety upgrade (Euler SF 3.00 vs 292.5 N); drives Blade 3 cyclic pitch."
+  },
+  "pushrod_3": {
+    "id": "pushrod_3",
+    "title": "Pitch Pushrod #3 -> Blade 4",
+    "qty": "3 off total",
+    "material": "OD5.5/ID3.0 CFRP + 7075 spigots",
+    "mass": "3.99 g/ea",
+    "description": "D51 safety upgrade (Euler SF 3.00 vs 292.5 N); drives Blade 4 cyclic pitch."
+  },
+  "rotor_pulley": {
+    "id": "rotor_pulley",
+    "title": "Main Rotor Pulley (72T 3MGT Spec)",
+    "qty": "1 off (D49 shows 68T env.)",
+    "material": "CNC Aluminum",
+    "mass": "28.03 g (72T D51)",
+    "description": "Fixed to main shaft; delivers 2.40 N.m nominal torque at 2369 RPM."
+  },
+  "servo_horn_x": {
+    "id": "servo_horn_x",
+    "title": "Servo Horn X (r = 6.0 mm)",
+    "qty": "2 off",
+    "material": "Al 7075 horn + pin",
+    "mass": "0.81 g",
+    "description": "Converts Servo X shaft rotation (-ax) into X carriage linear displacement."
+  },
+  "servo_horn_y": {
+    "id": "servo_horn_y",
+    "title": "Servo Horn Y (r = 6.0 mm)",
+    "qty": "2 off",
+    "material": "Al 7075 horn + pin",
+    "mass": "0.81 g",
+    "description": "Converts Servo Y shaft rotation (+ay) into Y carriage linear displacement."
+  },
+  "servo_link_x": {
+    "id": "servo_link_x",
+    "title": "Servo Drag Link X (L = 36 mm)",
+    "qty": "1 off",
+    "material": "CFRP link",
+    "mass": "0.45 g",
+    "description": "Couples Servo Horn X pin (68, 0) to X Carriage lug pin (32, 0)."
+  },
+  "servo_link_y": {
+    "id": "servo_link_y",
+    "title": "Servo Drag Link Y (L = 33 mm)",
+    "qty": "1 off",
+    "material": "CFRP link",
+    "mass": "0.41 g",
+    "description": "Couples Servo Horn Y pin (-4, -60) to Y Carriage lug pin (-4, -27)."
+  },
+  "servo_mount_plates": {
+    "id": "servo_mount_plates",
+    "title": "Servo Mount Plates & Standoffs",
+    "qty": "2 plates + 8 standoffs",
+    "material": "CFRP + SS M2 hardware",
+    "mass": "9.23 g plates",
+    "description": "Supports X and Y cyclic pitch servos above the link upright."
+  },
+  "servo_x": {
+    "id": "servo_x",
+    "title": "Pitch Servo X (CHASERVO DS09)",
+    "qty": "2 off (X & Y)",
+    "material": "CHASERVO DS09 (7.4 V)",
+    "mass": "29 g pair allowance",
+    "description": "Controls e_x eccentric displacement; CAD envelope shows D49 placeholder."
+  },
+  "servo_y": {
+    "id": "servo_y",
+    "title": "Pitch Servo Y (CHASERVO DS09)",
+    "qty": "2 off (X & Y)",
+    "material": "CHASERVO DS09 (7.4 V)",
+    "mass": "29 g pair allowance",
+    "description": "Controls e_y eccentric displacement; independent of X axis."
+  },
+  "upright_drive": {
+    "id": "upright_drive",
+    "title": "Upright Frame (Drive Side)",
+    "qty": "2 off (link/drive)",
+    "material": "CFRP QI",
+    "mass": "13.29 g",
+    "description": "Static drive-side A-frame reacting X2820 motor mount and 122.8 N belt pull."
+  },
+  "upright_link": {
+    "id": "upright_link",
+    "title": "Upright Frame (Link Side)",
+    "qty": "2 off (link/drive)",
+    "material": "CFRP QI + C7B doublers",
+    "mass": "13.29 g + doublers",
+    "description": "Static -Z/+Z structural A-frame carrying bearing housings and servo plates."
+  },
+  "x2820_motor": {
+    "id": "x2820_motor",
+    "title": "SunnySky X2820 V3 570KV Motor",
+    "qty": "1 off (6S class)",
+    "material": "Outrunner brushless (D49 env.)",
+    "mass": "145.00 g booked",
+    "description": "Turns 20T drive pulley at 8528 RPM nominal (43.0 A phase, 596 W shaft)."
+  },
+  "x_carriage": {
+    "id": "x_carriage",
+    "title": "X-Axis Eccentric Carriage & 6706 Bearing",
+    "qty": "1 carriage + hub + 6706",
+    "material": "CFRP + Al 7075 + 30x37x4 bearing",
+    "mass": "20.48 g group",
+    "description": "Slides in (ex, ey); 6706 bearing decouples spinning carrier from static hub."
+  },
+  "y_carriage": {
+    "id": "y_carriage",
+    "title": "Y-Axis Cross-Slide Carriage",
+    "qty": "1 carriage + X rails + pin",
+    "material": "CFRP + guide rods + stops",
+    "mass": "11.46 g carriage",
+    "description": "Slides linearly along Y (+/-4.0 mm); carries X guide rails and X carriage."
+  },
+  "blade_cap_top": {
+    "id": "blade_cap_top",
+    "title": "UD CFRP Spar Cap (Upper)",
+    "qty": "8 caps total",
+    "material": "0.3x14 mm UD CFRP",
+    "mass": "1.30 g/cap",
+    "description": "Doubled thickness vs early design to boost flapwise natural frequency."
+  },
+  "blade_cap_bot": {
+    "id": "blade_cap_bot",
+    "title": "UD CFRP Spar Cap (Lower)",
+    "qty": "8 caps total",
+    "material": "0.3x14 mm UD CFRP",
+    "mass": "1.30 g/cap",
+    "description": "Symmetric lower cap reacting outward centrifugal bending."
+  },
+  "blade_spar": {
+    "id": "blade_spar",
+    "title": "CFRP Main Blade Spar (OD5.5/ID3.5)",
+    "qty": "4 blades",
+    "material": "Pultruded UD CFRP",
+    "mass": "4.38 g/blade",
+    "description": "Spine along 30% chord pitch axis carrying bending & root plug loads."
+  },
+  "blade_plug_link": {
+    "id": "blade_plug_link",
+    "title": "17-4PH Root Plug (Link Side)",
+    "qty": "4 blades",
+    "material": "17-4PH H900 stepped steel",
+    "mass": "1.90 g/blade",
+    "description": "SC02 22 mm stepped taper + R0.2 fillet + 0.6 mm shoulder relief."
+  },
+  "blade_plug_drive": {
+    "id": "blade_plug_drive",
+    "title": "17-4PH Root Plug (Drive Side)",
+    "qty": "4 blades",
+    "material": "17-4PH H900 stepped steel",
+    "mass": "2.11 g/blade",
+    "description": "SC02 22 mm stepped taper pin seating into Drive Endplate bushing."
+  },
+  "blade_tungsten": {
+    "id": "blade_tungsten",
+    "title": "Tungsten LE Ballast Rod (SC02)",
+    "qty": "4 blades",
+    "material": "Sintered Tungsten dia 3x70 mm",
+    "mass": "9.53 g/blade",
+    "description": "Shifted aft to 10% chord (0.82 mm skin clearance) for zero chordwise CG offset."
+  },
+  "blade_core": {
+    "id": "blade_core",
+    "title": "Rohacell 71/75 PMI Foam Core",
+    "qty": "4 blades",
+    "material": "Closed-cell structural foam",
+    "mass": "2.23 g/blade",
+    "description": "Stabilizes airfoil profile against skin buckling with minimal weight."
+  },
+  "blade_skin": {
+    "id": "blade_skin",
+    "title": "NACA 0015 CFRP Blade Skin (SC02)",
+    "qty": "4 blades",
+    "material": "0.25 mm woven CFRP + epoxy",
+    "mass": "8.56 g/blade",
+    "description": "Aerodynamic lifting shell; 45 mm chord x 200 mm span, 30% chord pivot."
+  },
+  "blade_horn": {
+    "id": "blade_horn",
+    "title": "CFRP Blade Pitch Horn (r = 7 mm)",
+    "qty": "4 blades",
+    "material": "QI CFRP",
+    "mass": "0.19 g/blade",
+    "description": "Lever arm at +Z blade end converting pushrod force into cyclic pitch."
+  },
+  "blade_horn_pin": {
+    "id": "blade_horn_pin",
+    "title": "Pitch Horn Pin & DIN 6799 Clip",
+    "qty": "4 blades",
+    "material": "Stainless steel",
+    "mass": "0.15 g/blade",
+    "description": "Joins master arm or pushrod eyelet cleanly to blade pitch horn."
+  },
+  "blade_horn_clip": {
+    "id": "blade_horn_clip",
+    "title": "DIN 6799 E-Clip",
+    "qty": "4 clips",
+    "material": "Spring steel",
+    "mass": "0.017 g/clip",
+    "description": "Locks pushrod eyelet onto blade pitch horn pin."
+  },
+  "blade_adh_link": {
+    "id": "blade_adh_link",
+    "title": "DP420NS Root Bond (Link/Drive)",
+    "qty": "8 joints",
+    "material": "3M Scotch-Weld DP420NS",
+    "mass": "0.036 g/joint",
+    "description": "21.4 mm structural epoxy bond with 0.6 mm air setback reducing peel."
+  },
+  "blade_adh_drive": {
+    "id": "blade_adh_drive",
+    "title": "DP420NS Root Bond (Drive)",
+    "qty": "8 joints",
+    "material": "3M Scotch-Weld DP420NS",
+    "mass": "0.036 g/joint",
+    "description": "Structural epoxy bond inside OD 3.5 mm spar bore."
+  },
+  "blade_adh_ballast": {
+    "id": "blade_adh_ballast",
+    "title": "Ballast Pocket Epoxy",
+    "qty": "4 pockets",
+    "material": "3M DP420NS in Rohacell",
+    "mass": "0.084 g/blade",
+    "description": "Retains tungsten ballast inside machined 3.2 mm foam bore."
+  }
+}
